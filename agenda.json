@@ -9022,5 +9022,617 @@
         "categoria": "SECOS / MERCEARIA / CONFEITARIA",
         "filial": "CONVENIENCIA RIO VERDE",
         "previsaoEntrega": "08/01/2027"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE ITUIUTABA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE PARADA BONITA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE BURITI",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE ARAPORA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE CAMPINA VERDE",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE UBERLANDIA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE RIO VERDE",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE CENTRALINA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE OLHOS DAGUA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE MINEIROS",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE BARREIRAS",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE PRESIDENTE VENCESLAU",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE CEZARINA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE GURUPI",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA ITUIUTABA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA PARADA BONITA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA BURITI",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA ARAPORA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA CAMPINA VERDE",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA UBERLANDIA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA RIO VERDE",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA CENTRALINA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA OLHOS DAGUA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA MINEIROS",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA BARREIRAS",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA PRESIDENTE VENCESLAU",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA CEZARINA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA GURUPI",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA PIRANHAS",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA L3",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA L5",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA L6",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA L7",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA L14",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS ITUIUTABA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS PARADA BONITA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS BURITI",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS ARAPORA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS CAMPINA VERDE",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS UBERLANDIA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS RIO VERDE",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS CENTRALINA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS OLHOS D'AGUA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS MINEIROS",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS BARREIRAS",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS PRES. VENCESLAU",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSÓRIOS CEZARINA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSÓRIOS GURUPI",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "VARIEDADES UBERLANDIA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "VARIEDADES CENTRALINA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "07/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "VARIEDADES GURUPI",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE ITUIUTABA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE PARADA BONITA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE BURITI",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE ARAPORA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE CAMPINA VERDE",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE UBERLANDIA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE RIO VERDE",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE CENTRALINA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE OLHOS DAGUA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE MINEIROS",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE BARREIRAS",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE PRESIDENTE VENCESLAU",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE CEZARINA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "RESTAURANTE GURUPI",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA ITUIUTABA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA PARADA BONITA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA BURITI",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA ARAPORA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA CAMPINA VERDE",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA UBERLANDIA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA RIO VERDE",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA CENTRALINA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA OLHOS DAGUA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA MINEIROS",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA BARREIRAS",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA PRESIDENTE VENCESLAU",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA CEZARINA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA GURUPI",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA PIRANHAS",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA L3",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA L5",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA L6",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA L7",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "CONVENIENCIA L14",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS ITUIUTABA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS PARADA BONITA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS BURITI",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS ARAPORA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS CAMPINA VERDE",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS UBERLANDIA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS RIO VERDE",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS CENTRALINA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS OLHOS D'AGUA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS MINEIROS",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS BARREIRAS",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSORIOS PRES. VENCESLAU",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSÓRIOS CEZARINA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "ACESSÓRIOS GURUPI",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "VARIEDADES UBERLANDIA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "VARIEDADES CENTRALINA",
+        "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "21/12/2026",
+        "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
+        "filial": "VARIEDADES GURUPI",
+        "previsaoEntrega": "04/01/2027"
     }
 ]
