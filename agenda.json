@@ -9634,5 +9634,197 @@
         "categoria": "HIGIENE E LIMPEZA PESSOAL REVENDA",
         "filial": "VARIEDADES GURUPI",
         "previsaoEntrega": "04/01/2027"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação de Halls",
+        "filial": "GURUPI BR MANIA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "11/12/2026",
+        "categoria": "Reabastecimento Ação de Trento",
+        "filial": "CONVENIENCIA RIO VERDE",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "11/12/2026",
+        "categoria": "Reabastecimento Ação de Trento",
+        "filial": "CONVENI. CEZARINA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "11/12/2026",
+        "categoria": "Reabastecimento Ação de Trento",
+        "filial": "PIRANHAS CONVENIÊNCIA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação de Guaraná Antarctica",
+        "filial": "RESTAURANTE ARAPORA",
+        "previsaoEntrega": "11/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação de Guaraná Antarctica",
+        "filial": "RESTAURANTE BARREIRAS",
+        "previsaoEntrega": "11/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação de Guaraná Antarctica",
+        "filial": "RESTAURANTE BURITI",
+        "previsaoEntrega": "11/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação de Guaraná Antarctica",
+        "filial": "RESTAURANTE CAMPINA VERDE",
+        "previsaoEntrega": "11/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação de Guaraná Antarctica",
+        "filial": "RESTAURANTE CENTRALINA",
+        "previsaoEntrega": "11/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação de Guaraná Antarctica",
+        "filial": "RESTAURANTE CEZARINA",
+        "previsaoEntrega": "11/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação de Guaraná Antarctica",
+        "filial": "RESTAURANTE GURUPI",
+        "previsaoEntrega": "11/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação de Guaraná Antarctica",
+        "filial": "RESTAURANTE ITUIUTABA",
+        "previsaoEntrega": "11/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação de Guaraná Antarctica",
+        "filial": "RESTAURANTE MINEIROS",
+        "previsaoEntrega": "11/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação de Guaraná Antarctica",
+        "filial": "RESTAURANTE OLHOS D AGUA",
+        "previsaoEntrega": "11/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação de Guaraná Antarctica",
+        "filial": "RESTAURANTE PARADA BONITA",
+        "previsaoEntrega": "11/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação de Guaraná Antarctica",
+        "filial": "RESTAURANTE PRESIDENTE VENCESLAU",
+        "previsaoEntrega": "11/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação de Guaraná Antarctica",
+        "filial": "RESTAURANTE RIO VERDE",
+        "previsaoEntrega": "11/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação de Guaraná Antarctica",
+        "filial": "RESTAURANTE UBERLANDIA",
+        "previsaoEntrega": "11/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação talento 25g",
+        "filial": "RESTAURANTE ARAPORA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação talento 25g",
+        "filial": "RESTAURANTE BARREIRAS",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação talento 25g",
+        "filial": "RESTAURANTE BURITI",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação talento 25g",
+        "filial": "RESTAURANTE CAMPINA VERDE",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação talento 25g",
+        "filial": "RESTAURANTE CENTRALINA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação talento 25g",
+        "filial": "RESTAURANTE CEZARINA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação talento 25g",
+        "filial": "RESTAURANTE GURUPI",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação talento 25g",
+        "filial": "RESTAURANTE ITUIUTABA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação talento 25g",
+        "filial": "RESTAURANTE MINEIROS",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação talento 25g",
+        "filial": "RESTAURANTE OLHOS D AGUA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação talento 25g",
+        "filial": "RESTAURANTE PARADA BONITA",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação talento 25g",
+        "filial": "RESTAURANTE PRESIDENTE VENCESLAU",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação talento 25g",
+        "filial": "RESTAURANTE RIO VERDE",
+        "previsaoEntrega": "18/12/2026"
+    },
+    {
+        "dataAbertura": "04/12/2026",
+        "categoria": "Reabastecimento Ação talento 25g",
+        "filial": "RESTAURANTE UBERLANDIA",
+        "previsaoEntrega": "18/12/2026"
     }
 ]
